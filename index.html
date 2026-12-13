@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d0e10">
+  <meta name="description" content="CTYdada 的 AI 漫剧导演作品集。在线试看《末世入侵》《未来式修仙》和音乐 MV《当阳谣》，附镜头拆解及微信联系方式。">
+  <meta property="og:title" content="CTYdada · AI 漫剧导演作品集">
+  <meta property="og:description" content="独立完成 120 分钟番茄 IP 漫剧，原创首集 18 万播放。点击观看作品与镜头拆解。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ctydada.github.io/media/share.jpg">
+  <title>CTYdada · AI 漫剧导演作品集</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4q0-2.6 2.2-1.3l14 8q2.1 1.3 0 2.6l-14 8Q5 22.6 5 20Z"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="focus" viewBox="0 0 24 24"><path d="M2 8V3h6m8 0h6v5m0 8v5h-6m-8 0H2v-5"/><circle cx="12" cy="12" r="2" fill="currentColor"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="mark.svg" width="36" height="32" alt=""><span id="brand">CTYdada</span></a>
+    <nav aria-label="主导航"><a href="#works">精选作品</a><a href="#process">镜头拆解</a><a href="#about">关于我</a></nav>
+    <a class="contact" href="#contact">联系我 <svg><use href="#up"/></svg></a>
+  </header>
+  <main>
+    <section class="hero" id="top" aria-label="作品集首页">
+      <picture class="cover"><source media="(max-width:760px)" srcset="media/temple-mobile.webp"><img id="poster" src="media/temple.webp" fetchpriority="high" alt="宗门洞府"></picture>
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <div class="kicker">AI ANIMATION DIRECTOR <span>/</span> 2026</div>
+          <h1><em>AI</em> 漫剧导演<i></i></h1>
+          <p id="lead"></p>
+          <button class="cta" id="watch-pilot"><svg><use href="#play"/></svg>播放《末世入侵》第一集 <span id="length"></span></button>
+        </div>
+        <div class="controls">
+          <button class="scene" id="scene" aria-live="polite"><svg><use href="#focus"/></svg><span id="shot"></span></button>
+          <div class="pager">
+            <span class="counter"><strong id="number">01</strong><span id="ticks"></span><span id="count"></span></span>
+            <button class="circle prev" aria-label="上一张剧照"><svg><use href="#next"/></svg></button>
+            <button class="circle forward" aria-label="下一张剧照"><svg><use href="#next"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="works">
+      <div class="heading"><h2>精选作品</h2><span>SELECTED WORKS</span></div>
+      <div class="grid" id="films"></div>
+    </section>
+    <section class="wrap section" id="process">
+      <div class="heading"><h2>镜头拆解</h2><span>SHOT BREAKDOWN</span></div>
+      <div class="compare">
+        <h3>从星空到巨眼，怎样揭开灵兽的身份？</h3>
+        <p>《末世入侵》第一集结尾，参考了《崩坏：星穹铁道》中虚照揭晓自己就是阿哈的段落。</p>
+        <div class="pair">
+          <article>
+            <button id="original" class="thumbnail" aria-label="从 02:17 播放末世入侵第一集">
+              <img src="media/gaze.webp" alt="星空中，灵兽的金色巨眼俯视少年" loading="lazy">
+              <span class="circle"><svg><use href="#play"/></svg></span><span class="duration">02:17 – 片尾</span>
+            </button>
+            <h4><span>我的作品</span>《末世入侵》第一集</h4>
+            <p>白光闪过，少年在星空中悬浮。镜头拉远，少年缩到画面底部，灵兽睁开的金色眼睛几乎占满画面。开场时，它还小得能站在少年肩上。</p>
+          </article>
+          <article>
+            <button id="reference" class="thumbnail" aria-label="播放星穹铁道参考片段，原视频第 22 秒到第 38 秒">
+              <img src="media/reveal.webp" alt="参考镜头中黑暗里亮起的紫色眼睛" loading="lazy">
+              <span class="circle"><svg><use href="#play"/></svg></span><span class="duration">00:22 – 00:38</span>
+            </button>
+            <h4><span>镜头参考</span>《崩坏：星穹铁道》</h4>
+            <p>虚照回头一笑，周围的光线向后飞逝。人物跌入星空，暗处亮起紫色的眼睛，随即切到面具。这里借鉴了从人物视角切到巨大眼睛的构图变化。</p>
+          </article>
+        </div>
+      </div>
+      <div class="analysis">
+        <button id="still" aria-label="从所选镜头开始播放"><img alt="" loading="lazy"><span class="circle"><svg><use href="#play"/></svg></span></button>
+        <div class="notes">
+          <h3 id="question"></h3>
+          <div id="chapters"></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="about">
+      <div class="heading"><h2>关于我</h2><span>ABOUT ME</span></div>
+      <div class="about-grid"><h3 id="bio"></h3><div id="credits"></div></div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="kicker">GET IN TOUCH</div>
+      <h2>期待和你一起做下一部漫剧。</h2>
+      <div id="links"></div>
+      <div class="end"><span id="copyright"></span><a href="#top">回到顶部 ↑</a></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="film-title">
+    <div class="bar"><h2 id="film-title"></h2><button class="circle" id="dismiss" aria-label="关闭播放器"><svg><use href="#close"/></svg></button></div>
+    <video controls playsinline webkit-playsinline x5-playsinline preload="none" aria-labelledby="film-title"></video>
+    <div class="detail"><b id="type"></b><p id="summary"></p><div id="facts"></div><a id="source" hidden target="_blank" rel="noopener">查看项目资料 ↗</a><a id="backup" hidden target="_blank" rel="noopener">打开原视频 ↗</a></div>
+  </dialog>
+</body>
+</html>
